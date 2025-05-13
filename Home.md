@@ -1,1 +1,1 @@
-Welcome to the macroclickdepago-for-woocommerce wiki!
+Hola! Soy el desarrollador de este plugin. Estoy construyendo esta wiki poco a poco con el objetivo de ofrecer una documentación clara y útil que facilite futuras mejoras. Por ahora, se encuentra en desarrollo.
